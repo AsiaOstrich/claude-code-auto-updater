@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C /Users/alberthsu/Documents/GitHub/AsiaOstrich/claude-code-auto-updater remote -v)",
+      "Bash(git -C /Users/alberthsu/Documents/GitHub/AsiaOstrich/claude-code-auto-updater log --oneline)",
+      "Bash(git:*)",
+      "Bash(claude --version)",
+      "Bash(npm list:*)",
+      "Bash(claude plugin:*)",
+      "Bash(claude plugins:*)",
+      "Bash(gh repo:*)",
+      "Bash(chmod:*)",
+      "Bash(pwsh -Command \"& { $null = [System.Management.Automation.Language.Parser]::ParseFile\\(''scripts/update-claude.ps1'', [ref]$null, [ref]$errors\\); if \\($errors.Count -eq 0\\) { ''update-claude.ps1: OK'' } else { $errors } }\")"
+    ]
+  }
+}
